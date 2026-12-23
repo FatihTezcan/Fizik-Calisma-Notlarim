@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fizik Çalışma Notlarım: Dairesel Hareket</title>
+<title>Fizik Çalışma Notlarım</title>
 <style>
 :root{--bg:#fbfaf7;--card:#fff;--ink:#22252b;--soft:#5d636e;--line:#dcdad3;--force:#c8481d;--vel:#11805c;--weight:#777;--ball:#5b54c4;--tint:#f1efe8;color-scheme:light dark}
 @media(prefers-color-scheme:dark){:root{--bg:#17191d;--card:#1f2227;--ink:#eceae4;--soft:#a9aeb8;--line:#3a3e46;--force:#f0855c;--vel:#4cc79c;--weight:#a5a5a5;--ball:#9a94f0;--tint:#282c33}}
@@ -41,13 +41,15 @@ details p{margin:10px 0 4px}
 </defs></svg>
 <main>
 <h1>Fizik Çalışma Notlarım</h1>
-<p class="soft">Genel Fizik I, Bölüm 6: Dairesel hareket ve Newton kanunlarının diğer uygulamaları</p>
+<p class="soft">Genel Fizik I. Bölüm 6: Dairesel hareket. Bölüm 7: İş ve enerji.</p>
 <nav aria-label="İçindekiler"><ul>
-<li><a href="#ders1">Ders 1: Temel mantık</a></li>
-<li><a href="#ders2">Ders 2: Yatay çember soruları</a></li>
+<li><a href="#ders1">Bölüm 6, Ders 1: Temel mantık</a></li>
+<li><a href="#ders2">Bölüm 6, Ders 2: Yatay çember soruları</a></li>
+<li><a href="#b7ders3">Bölüm 7, Ders 3: Kinetik enerji ve iş-enerji teoremi</a></li>
+<li><a href="#b7ders4">Bölüm 7, Ders 4: Güç</a></li>
 </ul></nav>
 
-<h2 id="ders1">Ders 1: Temel mantık</h2>
+<h2 id="ders1">Bölüm 6, Ders 1: Temel mantık</h2>
 <h3>Sabit süratle dönen cismin neden ivmesi var?</h3>
 <p>İvme, hız <strong>vektörünün</strong> değişmesidir. Virajı sabit süratle dönen arabanın sürati aynı kalır ama yönü sürekli değişir. Yön değişiyorsa ivme vardır.</p>
 <table><thead><tr><th>İvme</th><th>Neyi değiştirir</th><th>Formül</th><th>Yönü</th></tr></thead><tbody>
@@ -90,7 +92,7 @@ details p{margin:10px 0 4px}
 <details><summary>Hız 2 katına çıkarsa gerilme kaç katına çıkar?</summary><p>T, v² ile orantılı olduğu için <strong>4 katına</strong> çıkar.</p></details>
 <details><summary>İp koparsa cisim hangi yöne gider?</summary><p><strong>Teğet doğrultusunda.</strong> Merkeze çeken kuvvet kalmadığı için cisim o anki hızının yönünde düz gider.</p></details>
 
-<h2 id="ders2">Ders 2: Yatay çember soruları</h2>
+<h2 id="ders2">Bölüm 6, Ders 2: Yatay çember soruları</h2>
 <p>Çember yatay olduğu için düşeyde denge vardır. Her soruda iki denklem yazılır: merkeze doğru ΣFᵣ = mv²/r, düşeyde ΣF_y = 0. Şekillerde merkez hep solda. Düz oklar gerçek kuvvet, kesikli oklar bileşendir.</p>
 
 <h3>1. Düz viraj</h3>
@@ -132,6 +134,73 @@ details p{margin:10px 0 4px}
 <details><summary>Düz viraj: r = 50 m, μₛ = 0,4. Maksimum hız kaç? Kütle 2 katına çıkarsa ne olur?</summary><p>v = √(0,4 · 10 · 50) = √200 ≈ <strong>14,1 m/s</strong>. Kütle sadeleştiği için hız <strong>değişmez</strong>.</p></details>
 <details><summary>Konik sarkaç: L = 2 m, θ = 37°, m = 0,8 kg. Hız ve gerilme kaç?</summary><p>r = 2 · 0,6 = 1,2 m. v = √(10 · 1,2 · 0,75) = <strong>3 m/s</strong>. T = mg/cosθ = 8 / 0,8 = <strong>10 N</strong>.</p></details>
 <details><summary>Eğimli buzlu viraj: v = 15 m/s, r = 30 m. Eğim açısı kaç derece?</summary><p>tanθ = 225 / (10 · 30) = 0,75 → <strong>θ = 37°</strong></p></details>
+
+<h2 id="b7ders3">Bölüm 7, Ders 3: Kinetik enerji ve iş-enerji teoremi</h2>
+<p>½mv² cismin <strong>sahip olduğu</strong> hareket enerjisidir. Kuvvet çarpı yol ise cisme <strong>aktarılan</strong> enerjidir, yani iş. İkisini iş-enerji teoremi bağlar:</p>
+<div class="f">W_net = K_son − K_ilk, K = ½mv²</div>
+<p>Yatay kuvvetle çekilen, sürtünmeli yoldaki cisim için:</p>
+<div class="f">K_ilk + F · yol − fₖ · yol = K_son</div>
+<ul><li>Yatay yolda fₖ = μₖmg (kuvvet de yataysa).</li><li>Bırakılan yay cisme +½kx² iş yapar. x metre olmalı.</li></ul>
+
+<h3>Örnek: sürtünmeli yolda çekilen kutu</h3>
+<p>Duran 4 kg'lık kutu yatay 20 N ile 4 m çekiliyor, μₖ = 0,3, g = 10 m/s².</p>
+<figure><svg viewBox="0 0 560 270" role="img" aria-label="Kutu 20 N ile sağa çekiliyor, 12 N sürtünme sola. 80 julün 48'i sürtünmeye, 32'si kinetik enerjiye gidiyor">
+<line class="ln" x1="30" y1="120" x2="530" y2="120"/><rect class="body" x="200" y="60" width="90" height="60" rx="5"/><text x="245" y="95" text-anchor="middle">4 kg</text>
+<line class="V" x1="290" y1="80" x2="380" y2="80"/><text x="392" y="85">F = 20 N</text><line class="F" x1="200" y1="105" x2="146" y2="105"/><text x="136" y="96" text-anchor="end">fₖ = 12 N</text>
+<rect x="30" y="150" width="500" height="36" rx="5" fill="none" stroke="var(--vel)" stroke-width="2"/><text x="280" y="173" text-anchor="middle">Kuvvetin verdiği: 20 · 4 = 80 J</text>
+<rect x="30" y="200" width="300" height="36" rx="5" fill="none" stroke="var(--force)" stroke-width="2"/><text x="180" y="223" text-anchor="middle">Sürtünmenin aldığı: 48 J</text>
+<rect x="334" y="200" width="196" height="36" rx="5" fill="none" stroke="var(--vel)" stroke-width="2"/><text x="432" y="223" text-anchor="middle">Kalan: K = 32 J</text></svg>
+<figcaption>Kuvvet enerji verir, sürtünme bir kısmını alır, kalanı hıza dönüşür.</figcaption></figure>
+<div class="f">½ · 4 · v² = 32 → v = 4 m/s</div>
+<div class="trap"><strong>Tuzak:</strong> 12 N bir kuvvettir, enerji değil. Enerjiden çıkarmadan önce yolla çarp.</div>
+
+<h3>Kendini dene</h3>
+<p class="soft">g = 10 m/s²</p>
+<details><summary>2 kg'lık cismin hızı 3 m/s'den 5 m/s'ye çıkıyor. Net iş kaç J?</summary><p>½ · 2 · 25 − ½ · 2 · 9 = <strong>16 J</strong></p></details>
+<details><summary>Duran 2 kg'lık kutu yatay 10 N ile 3 m çekiliyor, μₖ = 0,2. Son hız kaç?</summary><p>30 − 4 · 3 = 18 J. ½ · 2 · v² = 18 → <strong>v = 3√2 ≈ 4,2 m/s</strong></p></details>
+<details><summary>k = 400 N/m yay 10 cm sıkıştırılıp 1 kg'lık blokla bırakılıyor, sürtünme yok. Hız kaç?</summary><p>½ · 400 · 0,1² = 2 J. ½ · 1 · v² = 2 → <strong>v = 2 m/s</strong></p></details>
+<details><summary>Arabanın hızı 2 katına çıkarsa aynı frenle durma mesafesi kaç katına çıkar? Neden?</summary><p><strong>4 katına.</strong> Kinetik enerji hızın karesiyle orantılıdır, 4 katına çıkar. Fren kuvveti aynı olduğu için bu enerjiyi bitirmek 4 kat yol ister.</p></details>
+
+<h2 id="b7ders4">Bölüm 7, Ders 4: Güç</h2>
+<p>Güç, işin yapılma hızıdır: 1 saniyede kaç joule iş yapıldığı. Birimi watt, 1 W = 1 J/s.</p>
+<table><thead><tr><th>Soru ne verdi</th><th>Formül</th></tr></thead><tbody>
+<tr><td>Süre</td><td>P = W/Δt</td></tr><tr><td>Hız</td><td>P = F · v (kuvvet ve hız aynı yönde)</td></tr><tr><td>Güçten işe dönüş</td><td>W = ∫P dt</td></tr></tbody></table>
+<p>P = F · v ayrı bir kural değildir: iş/süre = F · yol/süre = F · v.</p>
+<div class="trap"><strong>Tuzak:</strong> kWh güç değil enerji birimidir: 1 kWh = 1000 W · 3600 s = 3,6 · 10⁶ J.</div>
+
+<h3>Asansör</h3>
+<figure><svg viewBox="0 0 360 270" role="img" aria-label="Yukarı çıkan asansör: halat kuvveti yukarı, ağırlık ve sürtünme aşağı">
+<rect class="body" x="130" y="100" width="100" height="70" rx="5"/><line class="F" x1="180" y1="100" x2="180" y2="25"/><text x="192" y="42">T</text>
+<line class="W" x1="155" y1="170" x2="155" y2="245"/><text x="143" y="240" text-anchor="end">mg</text><line class="F" x1="205" y1="170" x2="205" y2="208"/><text x="217" y="208">f</text>
+<line class="V" x1="270" y1="165" x2="270" y2="105"/><text x="282" y="140">v</text></svg>
+<figcaption>Asansör yukarı çıkarken sürtünme de aşağı doğrudur, T'ye eklenir.</figcaption></figure>
+<div class="f">Sabit hız: T = mg + f<br>Yukarı ivme: T = mg + f + ma<br>Güç: P = T · v</div>
+<p>Slayttaki örnek (1800 kg, f = 4000 N, g = 9,8): sabit 3 m/s'de T = 21 640 N ve P ≈ 6,49 · 10⁴ W. Yukarı 1 m/s² ivmede T = 23 440 N, P = 23 440 · v.</p>
+
+<h3>Konum verilirse</h3>
+<div class="f">x → türev → v → türev → a → F = ma → P = F · v</div>
+<p>Örnek: 2 kg, x = t + 2t². v = 1 + 4t, a = 4 m/s², F = 8 N, P = 8 + 32t. 0-2 s arasında v 1'den 9 m/s'ye çıkar, W = 81 − 1 = 80 J.</p>
+<div class="trap"><strong>Tuzak:</strong> t = 0'da hız sıfır olmayabilir. K_ilk'i çıkarmayı unutma.</div>
+
+<h3>Yaylı eğik düzlem</h3>
+<figure><svg viewBox="0 0 420 270" role="img" aria-label="Yayın eğik düzlemde yukarı fırlattığı blok: hareket yukarı, sürtünme düzlem boyunca aşağı, ağırlık düşey aşağı">
+<path class="ln" d="M140 245L261 35L261 245Z"/><path d="M124 236L121 229L135 229L129 216L143 215L142 205" fill="none" stroke="var(--ball)" stroke-width="2"/><text class="s" x="108" y="228" text-anchor="end">yay</text>
+<rect class="body" x="-20" y="-16" width="40" height="32" rx="4" transform="translate(184 132) rotate(-60)"/>
+<line class="V" x1="195" y1="113" x2="223" y2="64"/><text x="186" y="72" text-anchor="end">hareket</text><line class="F" x1="173" y1="151" x2="156" y2="180"/><text x="140" y="163" text-anchor="end">sürtünme</text>
+<line class="W" x1="184" y1="132" x2="184" y2="207"/><text x="196" y="206">mg</text><text class="s" x="156" y="240">θ</text><text x="272" y="146">h</text></svg>
+<figcaption>Yay enerji verir, yerçekimi ve sürtünme alır. Enerji bitince blok durur.</figcaption></figure>
+<p>Blok başta da sonda da durduğu için net iş sıfırdır. Düzlem boyunca d kadar gidiyorsa h = d sinθ:</p>
+<div class="f">½kx² = mg sinθ · d + μₖmg cosθ · d</div>
+<p>Slayttaki örnek (0,2 kg, k = 1400 N/m, x = 0,1 m, 60°): sürtünmesiz d ≈ 4,12 m, μₖ = 0,4 ile d ≈ 3,35 m.</p>
+<div class="trap"><strong>Tuzak:</strong> Eğik düzlemde N = mg değil, N = mg cosθ. Yükseklikte sin, sürtünmede cos var.</div>
+
+<h3>Kendini dene</h3>
+<p class="soft">g = 10 m/s², sin37° = 0,6, cos37° = 0,8</p>
+<details><summary>Vinç 50 kg'lık yükü sabit hızla 10 s'de 6 m kaldırıyor. Gücü kaç W?</summary><p>F = 500 N, W = 500 · 6 = 3000 J, P = 3000 / 10 = <strong>300 W</strong></p></details>
+<details><summary>500 kg'lık asansör, f = 1000 N, hız 2 m/s. Sabit hızda ve yukarı 2 m/s² ivmede güç kaç W?</summary><p>Sabit hız: T = 6000 N, P = <strong>12 000 W</strong>. İvmeli: T = 7000 N, o anda P = <strong>14 000 W</strong>.</p></details>
+<details><summary>3 kg'lık parçacık, x = 2t + t². P(t) ve 0-2 s arasındaki iş?</summary><p>v = 2 + 2t, a = 2, F = 6 N, <strong>P = 12 + 12t</strong>. W = 54 − 6 = <strong>48 J</strong></p></details>
+<details><summary>Aynı kütleli iki kişi aynı merdiveni çıkıyor, biri koşarak, biri yürüyerek. İş ve güçlerini karşılaştır.</summary><p>Yerçekimine karşı işleri <strong>aynı</strong>, çünkü iş mgh'dir. Güçleri <strong>farklı</strong>: koşan aynı işi daha kısa sürede yapar, gücü daha büyüktür.</p></details>
+<details><summary>1 kg'lık blok, k = 600 N/m yay 20 cm sıkışık, 37° eğik düzlem. Sürtünmesiz ve μₖ = 0,5 ile kaç m gider?</summary><p>Yay 12 J verir. Sürtünmesiz: 12 = 6d → <strong>2 m</strong>. Sürtünmeli: 12 = 6d + 4d → <strong>1,2 m</strong></p></details>
 
 <p class="soft" style="margin-top:56px;font-size:.9rem">Konu sırası ve slayt örnekleri: Pamukkale Üniversitesi Fizik Bölümü, Genel Fizik I ders notları (kaynak kitap: Serway ve Beichner, Fizik 1).</p>
 </main>
